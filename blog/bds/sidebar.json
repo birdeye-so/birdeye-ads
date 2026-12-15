@@ -3,15 +3,15 @@
     {
       "name": "Insights",
       "desc": "Insights is a feature that allows users to analyze market trends in various aspects and dive deep into many industry sectors.",
-      "url": "https://birdeye.so/insights",
+      "url": "https://birdeyeterminal.com/insights",
       "target": "_blank",
       "icon": "",
       "date": ""
     },
     {
-      "name": "Find Gems",
-      "desc": "Find Gems is a feature that helps user identify potential Tokens at the current time.",
-      "url": "https://birdeye.so/find-gems",
+      "name": "Trendings",
+      "desc": "Trending tokens is a feature that helps user identify potential Tokens at the current time.",
+      "url": "https://birdeyeterminal.com",
       "target": "_blank",
       "icon": "",
       "date": ""
@@ -19,7 +19,7 @@
     {
       "name": "Trenches",
       "desc": "Launch Explorer is a feature that enables users to access real-time data of tokens on popular launchpads like pump.fun, letsbonk.fun,...",
-      "url": "https://birdeye.so/solana/new-listings",
+      "url": "https://birdeyeterminal.com/solana?tab=trenches",
       "target": "_blank",
       "icon": "",
       "date": ""
